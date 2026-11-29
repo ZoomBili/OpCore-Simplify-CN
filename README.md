@@ -1,4 +1,4 @@
-[OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) 最新汉化版，汉化源日期线为20261120  
+[OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) 最新汉化版，汉化源日期线为20261129  
 部分汉化参考了[OpCore-Simplify-Chinese](https://github.com/firste2026/OpCore-Simplify-Chinese)  项目。  
 为什么汉化？  
 不要问为什么，hd4600核显天下第一🐶，现已支持tahoe  
@@ -7,6 +7,12 @@
 
 
 ## 更新说明
+
+### 20261129
+
+- 同步上游 `6241330`（2026-11-20）→ `37e5eaa`（2026-11-29）的全部更新。
+- 选中 `BTLEAdvFixup` 时自动追加启动参数 `-btleadv`（Intel 蓝牙 AWDL 修复）。
+- README 汉化源日期线更新为 `20261129`。
 
 ### 20261120
 
