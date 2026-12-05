@@ -1,4 +1,4 @@
-[OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) 最新汉化版，汉化源日期线为20261129  
+[OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) 最新汉化版，汉化源日期线为20261205  
 部分汉化参考了[OpCore-Simplify-Chinese](https://github.com/firste2026/OpCore-Simplify-Chinese)  项目。  
 为什么汉化？  
 不要问为什么，hd4600核显天下第一🐶，现已支持tahoe  
@@ -7,6 +7,17 @@
 
 
 ## 更新说明
+
+### 20261205
+
+- 同步上游 `37e5eaa`（2026-11-29）→ `662067b`（2026-12-05）的全部更新。
+- 同步 SSDTTime 上游：重写 ACPI 表加载与预补丁流程，应用预补丁后自动重算 DSDT 校验和；增强表签名与二进制校验；iasl 下载优先使用 open-acpica GitHub Releases（同时获取 iasl.exe 与 acpidump.exe），失败时回退 Intel 官网，并屏蔽有问题的 `20260408` 版本；Linux 下导出 ACPI 表时补充读取权限。
+- 新增 `Scripts/acpi_scope.py`：自动分析 DSDT/SSDT 的 Scope 引用，必要时重排或生成补丁，修复 macOS ACPICA 下的 Scope 查找错误（`AE_NOT_FOUND`）；移除旧的 RCSP（`remove_conditional_scope`）补丁。
+- 调整 ACPI 补丁生成：PLUG 的 `_DSM` 改为在 `_OSI ("Darwin")` 内判断并补充 `Else` 返回；BUS0 SSDT 固定命名；修复 RTC0 唯一设备名与 `External` 声明；`apply_acpi_patches` 保留 `Enabled` 且不再按 Comment 排序。
+- AMD 数据更新：补全 AMD CPU 代号（Naples、Rome、Genoa、Bergamo、Turin、Strix Halo 等）与芯片组列表；AMD 平台 MMIO 白名单改为按芯片组范围判断；新增 USB4 NHI PCI ID 检测并据此启用相关内核补丁；改进 AMD 内核补丁及 `_mtrr_update_action`、TRX40 的处理。
+- Intel 芯片组数据同步并重排（补全 Meteor Lake、Arrow Lake、Panther Lake、Wildcat Lake 等），据此更新 `DevirtualiseMmio`、`ProtectUefiServices` 等 Quirks 判断（12 代及以上笔记本不再启用 `DevirtualiseMmio`）。
+- NootRX 下载地址切换为 `git.chefkiss.dev`。
+- 新增错误提示与界面文案已汉化，README 汉化源日期线更新为 `20261205`。
 
 ### 20261129
 
