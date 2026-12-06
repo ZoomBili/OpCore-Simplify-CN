@@ -1,4 +1,4 @@
-[OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) 最新汉化版，汉化源日期线为20261205  
+[OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) 最新汉化版，汉化源日期线为20261206  
 部分汉化参考了[OpCore-Simplify-Chinese](https://github.com/firste2026/OpCore-Simplify-Chinese)  项目。  
 为什么汉化？  
 不要问为什么，hd4600核显天下第一🐶，现已支持tahoe  
@@ -7,6 +7,12 @@
 
 
 ## 更新说明
+
+### 20261206
+
+- 同步上游 `662067b`（2026-12-05）→ `f2ca2a7`（2026-12-05）的全部更新。
+- 修复 iasl 下载时对 open-acpica GitHub Releases 版本标签的识别：改为从 `/acpica/releases/tag/` 链接中提取标签，不再依赖已失效的 `<li data-item-id="release-` 结构。
+- README 汉化源日期线更新为 `20261206`。
 
 ### 20261205
 
