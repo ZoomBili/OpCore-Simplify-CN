@@ -631,7 +631,7 @@ kexts = [
         },
         download_info={
             "id": 185465401,
-            "url": "https://github.com/daliansky/OS-X-USB-Inject-All/releases/download/v0.8.0/XHCI-unsupported.kext.zip"
+            "url": "https://github.com/daliansky/OS-X-USB-Inject-All/releases/download/v0.8.1/XHCI-unsupported.zip"
         }
     ),
     KextInfo(
@@ -1029,6 +1029,17 @@ kexts = [
         github_repo={
             "owner": "acidanthera",
             "repo": "HibernationFixup"
+        }
+    ),
+    KextInfo(
+        name="NativeTouchID",
+        description="使用第三方指纹传感器启用 macOS 原生 Touch ID",
+        category="Extras",
+        min_darwin_version="22.0.0",
+        requires_kexts=["Lilu"],
+        github_repo={
+            "owner": "lzhoang2801",
+            "repo": "NativeTouchID"
         }
     ),
     KextInfo(

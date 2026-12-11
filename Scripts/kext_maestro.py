@@ -391,6 +391,21 @@ class KextMaestro:
                 else:
                     selected_kexts.append("XHCI-unsupported")
 
+        for biometric_device, biometric_props in hardware_report.get("Biometric", {}).items():
+            device_id = biometric_props.get("Device ID")
+
+            if device_id in pci_data.FingerprintSensorIDs:
+                print("\n*** 已检测到 {} 为生物识别设备。".format(biometric_device))
+                print("")
+                print(
+                    "\033[1;93m注意:\033[0m NativeTouchID 需要其用户态守护进程才能启用 Touch ID。")
+                print(
+                    "安装与 Windows Hello 双系统指南: https://github.com/lzhoang2801/NativeTouchID")
+                print("")
+                self.utils.request_input("按回车键继续...")
+                selected_kexts.append("NativeTouchID")
+                break
+
         if "Sandy Bridge" in hardware_report.get("CPU").get("Codename"):
             selected_kexts.append("ASPP-Override")
 

@@ -1,4 +1,4 @@
-[OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) 最新汉化版，汉化源日期线为20261206  
+[OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) 最新汉化版，汉化源日期线为20261211  
 部分汉化参考了[OpCore-Simplify-Chinese](https://github.com/firste2026/OpCore-Simplify-Chinese)  项目。  
 为什么汉化？  
 不要问为什么，hd4600核显天下第一🐶，现已支持tahoe  
@@ -7,6 +7,14 @@
 
 
 ## 更新说明
+
+### 20261211
+
+- 同步上游 `f2ca2a7`（2026-12-06）→ `cad86bb`（2026-12-11）的全部更新。
+- 新增 `NativeTouchID` kext 支持：识别指纹传感器 PCI ID（`27C6-533C`），生物识别设备不再一律标记为不兼容，命中的设备按 Darwin 22.0.0 起的兼容区间处理并自动选中 `NativeTouchID`（依赖 Lilu），同时提示需安装其用户态守护进程及 Windows Hello 双系统指南。
+- `XHCI-unsupported` 下载地址更新为 v0.8.1（资产名改为 `XHCI-unsupported.zip`）。
+- 顺带修正部分日志文案（Intel Wi-Fi / GPU 检测提示的英文冠词）。
+- README 汉化源日期线更新为 `20261211`。
 
 ### 20261206
 
