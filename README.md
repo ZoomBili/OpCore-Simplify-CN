@@ -1,4 +1,4 @@
-[OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) 最新汉化版，汉化源日期线为20261211  
+[OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) 最新汉化版，汉化源日期线为20261213  
 部分汉化参考了[OpCore-Simplify-Chinese](https://github.com/firste2026/OpCore-Simplify-Chinese)  项目。  
 为什么汉化？  
 不要问为什么，hd4600核显天下第一🐶，现已支持tahoe  
@@ -7,6 +7,14 @@
 
 
 ## 更新说明
+
+### 20261213
+
+- 同步上游 `cad86bb`（2026-12-11）→ `5bf600f`（2026-12-13）的全部更新。
+- 重写 `Scripts/acpi_scope.py` 的 AML 解析：改用符号表（`ChainMap`）与延迟控制块遍历替代旧的 `_bind_nodes` 两遍绑定，扩展操作码按参数类型表统一遍历（支持 `NameOrRef`、`Byte/Word/DWordData`、`Else` 等），并把 Method 参数数量纳入符号解析。
+- 减少 ACPI Scope 补丁体积：新增相邻保护块合并（`_pack_adjacent_guards`）与重复 Scope 拆分（`_separate_repeated_scope`），增加 `rebase` 类型补丁，重构为 `_plan_scope_patches`，并缓存字段的零偏移数据。
+- 跳过父前缀无法解析的 AML `External` 声明，避免错误推断方法参数数量。
+- 新增错误提示已汉化，README 汉化源日期线更新为 `20261213`。
 
 ### 20261211
 
