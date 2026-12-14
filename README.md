@@ -1,4 +1,4 @@
-[OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) 最新汉化版，汉化源日期线为20261213  
+[OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) 最新汉化版，汉化源日期线为20261214  
 部分汉化参考了[OpCore-Simplify-Chinese](https://github.com/firste2026/OpCore-Simplify-Chinese)  项目。  
 为什么汉化？  
 不要问为什么，hd4600核显天下第一🐶，现已支持tahoe  
@@ -7,6 +7,13 @@
 
 
 ## 更新说明
+
+### 20261214
+
+- 同步上游 `5bf600f`（2026-12-13）→ `777069c`（2026-12-14）的全部更新。
+- `Scripts/acpi_scope.py`：重写 `_extend_producer_if` 的相邻 If 合并判定。改为按起始偏移从模块级控制块表中直接取出「守卫 If」，不再逐层向上寻找最近的控制块；仅当相邻 If 的条件与守卫 If 完全一致（`\x93` + 单字节字段引用，且字段宽度与标量尺寸表匹配）、该名称只对应一个在生产者之前声明的非表 `Field` 时才合并，避免复制重复谓词或引用尚未声明的字段。
+- 合并后的替换区间、包长度编码与上下文校验统一以守卫 If 为基准；`_extend_producer_if` 新增 `declarations` 参数。
+- README 汉化源日期线更新为 `20261214`。
 
 ### 20261213
 
