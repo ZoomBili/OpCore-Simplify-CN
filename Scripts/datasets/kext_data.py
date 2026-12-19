@@ -95,10 +95,6 @@ kexts = [
         github_repo={
             "owner": "ChefKissInc",
             "repo": "SMCRadeonSensors"
-        },
-        download_info={
-            "id": int("".join(random.choices('0123456789', k=9))),
-            "url": "https://nightly.link/ChefKissInc/SMCRadeonSensors/workflows/main/master/Artifacts.zip"
         }
     ),
     KextInfo(
@@ -451,15 +447,6 @@ kexts = [
         github_repo={
             "owner": "lshbluesky",
             "repo": "IntelBluetoothFirmware"
-        }
-    ),
-    KextInfo(
-        name="RealtekBluetoothFirmware",
-        description="上传固件以启用 Realtek 蓝牙支持",
-        category="Bluetooth",
-        github_repo={
-            "owner": "thegwchr",
-            "repo": "RealtekBluetoothFirmware"
         }
     ),
     KextInfo(

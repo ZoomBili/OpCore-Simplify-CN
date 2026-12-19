@@ -1,4 +1,4 @@
-[OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) 最新汉化版，汉化源日期线为20261214  
+[OpCore-Simplify](https://github.com/lzhoang2801/OpCore-Simplify) 最新汉化版，汉化源日期线为20261219  
 部分汉化参考了[OpCore-Simplify-Chinese](https://github.com/firste2026/OpCore-Simplify-Chinese)  项目。  
 为什么汉化？  
 不要问为什么，hd4600核显天下第一🐶，现已支持tahoe  
@@ -7,6 +7,13 @@
 
 
 ## 更新说明
+
+### 20261219
+
+- 同步上游 `777069c`（2026-12-14）→ `0c7ec2f`（2026-12-19）的全部更新。
+- 移除 `RealtekBluetoothFirmware` kext 支持：删除 `kext_data.py` 中的条目、`pci_data.py` 中 `RealtekBluetoothIDs` 列表及其在 `BluetoothIDs` 中的合并，并去掉 `kext_maestro.py` 里对应的蓝牙选择分支。
+- `SMCRadeonSensors` 改用 GitHub Releases 获取（移除 `nightly.link` 的 `download_info`）。
+- README 汉化源日期线更新为 `20261219`。
 
 ### 20261214
 
