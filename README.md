@@ -8,6 +8,13 @@
 
 ## 更新说明
 
+### 20261219（第二次同步）
+
+- 同步上游 `0c7ec2f`（2026-12-19）→ `14a09b8`（2026-12-19）的全部更新。
+- `RealtekCardReader` 与 `RealtekCardReaderFriend` 的下载仓库由 `Baio1977` 切换到 `0xFireWolf`，并更新 `RealtekCardReaderFriend` 的描述。
+- 非 Sinetek 路线的 Realtek 读卡器改为选择 `RealtekCardReaderFriend`（会按依赖自动带上 `RealtekCardReader`）。
+- README 汉化源日期线保持为 `20261219`。
+
 ### 20261219
 
 - 同步上游 `777069c`（2026-12-14）→ `0c7ec2f`（2026-12-19）的全部更新。
